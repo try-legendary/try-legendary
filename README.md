@@ -1,6 +1,6 @@
 # Rakin 🔴
 
-I'm a student in Bangladesh who builds Java applications and browser extensions. I like problems that start with everyday questions, like how to split a fare when someone joins a ride halfway through.
+I'm a student in Bangladesh who loves researching and learning . I like problems that start with everyday questions, like how to split a fare when someone joins a ride halfway through.
 
 [LinkedIn](https://www.linkedin.com/in/sk-rakinul-haque-a732283a1/) · [Email](mailto:rakintrying@gmail.com) · [Facebook](https://www.facebook.com/trylegendary/) · [WhatsApp](https://wa.me/8801974720130)
 
